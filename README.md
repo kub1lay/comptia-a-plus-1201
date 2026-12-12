@@ -1,6 +1,6 @@
 # CompTIA A+ (220-1201 Core 1) Türkçe Çalışma Notları
 
-Bu depo, CompTIA A+ **220-1201 (Core 1)** sınav müfredatına ve Professor Messer video akışına uygun olarak hazırlanmış Türkçe çalışma notlarını içerir.
+Bu depo, CompTIA A+ **220-1201 (Core 1)** sınav müfredatına uygun olarak hazırlanmış Türkçe çalışma notlarını içerir.
 
 ## İçindekiler (Core 1 — 220-1201)
 
