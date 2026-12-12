@@ -62,7 +62,7 @@
 * **Zararlı Yazılım Belirtileri (Malware Indicators):** Beklenmedik veri kullanımı, aşırı pil tüketimi, izinsiz kamera/mikrofon erişimi, beklenmedik açılır pencereler, yeni bilinmeyen uygulamalar ve yavaş performans. Son çare olarak fabrika ayarlarına sıfırlayın (factory reset).
 * **Hatalı Şarj (Improper Charging):** Doğru watt değerinde şarj cihazı kullanın — çok düşük watt yavaş şarj eder, çok yüksek/uyumsuz cihaz bataryaya zarar verebilir. Şarj sırasında hafif ısınma normaldir ancak aşırı sıcaklık arıza belirtisidir. Kabloyu ve portu hasar veya kir açısından kontrol edin.
 
-## Dizüstü Bilgisayar Söküm En İyi Uygulamaları
+## Dizüstü Bilgisayar Söküm Uygulamaları
 
 * **Her adımı belgeleyin:** Söküm öncesinde ve sırasında fotoğraf çekin.
 * **Doğru aletleri kullanın:** Plastik açma aparatı (spudger/pry tool), yıldız (Phillips) ve Torx tornavidalar, cımbız.
