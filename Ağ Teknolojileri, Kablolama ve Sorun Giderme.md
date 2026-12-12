@@ -32,7 +32,7 @@
 * **Çapraz Kablo (Crossover):** Bir uçta T568A, diğer uçta T568B. Benzer cihazları doğrudan bağlar: PC → PC, switch → switch. Modern cihazlar **Auto-MDIX** kullandığı için çapraz kabloya artık pek ihtiyaç duyulmaz.
 * **RJ-11:** 6-pin (6P2C veya 6P4C). Telefon hatları ve DSL modemler için kullanılır. RJ-45'ten küçüktür ve RJ-45 ile değiştirilemez.
 
-> **Sınav İpucu:** T568B en yaygın standarttır. Pin sırasını mutlaka ezberle (**Turuncu/Beyaz, Turuncu, Yeşil/Beyaz, Mavi, Mavi/Beyaz, Yeşil, Kahverengi/Beyaz, Kahverengi**). Sınavda hangi rengin hangi pine denk geldiği sorulur.
+> **Sınav İpucu:** T568B en yaygın standarttır. Pin sırasını mutlaka ezberleyin (**Turuncu/Beyaz, Turuncu, Yeşil/Beyaz, Mavi, Mavi/Beyaz, Yeşil, Kahverengi/Beyaz, Kahverengi**). Sınavda hangi rengin hangi pine denk geldiği sorulur.
 
 ### Kablo Araçları
 
@@ -142,7 +142,7 @@
 | **Wireless Access Point (WAP)** | Kablolu ağı kablosuz (Wi-Fi) olarak genişletir. |
 | **Patch Panel** | Duvarlardan gelen kabloları düzenli biçimde sonlandırır; switch'lere kısa patch kablolarla bağlanır. |
 
-* **SOHO Router Kritik Ayarları:** DHCP havuzu tanımlama, DNS yönlendirme, Default Gateway (`192.168.1.1`), NAT ve Port Forwarding, WPA3/WPA2 SSID güvenliği, **varsayılan yönetici parolasını değiştirme** ve **firmware güncelleme**.
+* **SOHO Router Kritik Ayarları:** DHCP havuzu tanımlama, DNS yönlendirme, Default Gateway (`192.168.1.1`), NAT ve Port Forwarding, WPA3/WPA2 SSID güvenliği, **varsayılan yönetici parolasını değiştirme** ve **firmware'i güncelleme**.
 
 ## 5. Protokoller, Portlar ve Ağ Yapılandırması
 
@@ -154,7 +154,7 @@
 | **Güvenilirlik** | Garantili teslimat. Kayıp paketleri yeniden iletir. | Garanti yok. Paketler sırasız gelebilir veya kaybolabilir. |
 | **Hız** | Daha yavaş (onay/ACK ek yükü nedeniyle) | Daha hızlı (el sıkışma ve ACK yok) |
 | **Sıralama** | Sıralı — doğru sırada yeniden birleştirilir | Sırasız — uygulama kendisi yönetmelidir |
-| **Kullanım Alanları** | HTTP/S, FTP, SSH, SMTP — doğruluğun önemli olduğu her yer | DNS, DHCP, VoIP, video akışı, oyun — hızın doğruluktan önemli olduğu yerler |
+| **Kullanım Alanları** | HTTP/S, FTP, SSH, SMTP — doğruluğun önemli olduğu durumlar | DNS, DHCP, VoIP, video akışı, oyun — hızın doğruluktan önemli olduğu senaryolar |
 
 ### İyi Bilinen Portlar (Well-Known Ports)
 

@@ -6,10 +6,10 @@
 | :--- | :--- | :--- | :--- |
 | **ATX** | 12" × 9.6" | 7'ye kadar | Standart masaüstü kule kasa (tower). En yüksek genişletilebilirlik. |
 | **Micro-ATX (mATX)** | 9.6" × 9.6" | 4'e kadar | Bütçe dostu / kompakt sistemler. ATX kasalara da uyar. |
-| **Mini-ITX** | 6.7" × 6.7" | 1 | Küçük form faktör (SFF), HTPC, NUC tarzı sistemler. |
+| **Mini-ITX** | 6.7" × 6.7" | 1 | Küçük form faktörlü (SFF), HTPC, NUC tarzı sistemler. |
 | **E-ATX** | 12" × 13" | 8'e kadar | İş istasyonu / sunucu. E-ATX uyumlu kasa gerektirir. |
 
-> **Sınav İpucu:** Küçük form faktörleri (mATX, Mini-ITX) daha büyük kasalara sığar ancak büyük form faktörleri küçük kasalara **SIĞMAZ**. Bir Mini-ITX anakart ATX kasaya takılabilir; fakat bir ATX anakart Mini-ITX kasaya takılamaz.
+> **Sınav İpucu:** Küçük form faktörleri (mATX, Mini-ITX) daha büyük kasalara sığar; ancak büyük form faktörleri küçük kasalara **SIĞMAZ**. Bir Mini-ITX anakart ATX kasaya takılabilir; fakat bir ATX anakart Mini-ITX kasaya takılamaz.
 
 ## Temel Anakart Bileşenleri
 

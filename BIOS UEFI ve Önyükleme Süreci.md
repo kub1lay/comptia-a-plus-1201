@@ -13,7 +13,6 @@
 | **Ağdan Önyükleme** | Temel PXE | Tam PXE ve HTTP önyükleme desteği |
 
 > **Sınav İpucu:** Windows 11, **Secure Boot** açık **UEFI** ve bir **TPM 2.0** çipi gerektirir. Bir sistem Windows 11 çalıştıramıyorsa, donanımın uyumsuz olduğunu varsaymadan önce firmware içindeki UEFI ve TPM ayarlarını kontrol edin.
-> 
 
 ## Temel BIOS/UEFI Ayarları
 
@@ -35,7 +34,6 @@ Sistem güç aldığında CPU, işletim sistemini yüklemeye çalışmadan önce
 - **No POST (Açılış Testi Başarısız):** Sistem güç alıyor ancak hiçbir şey olmuyorsa şunları kontrol edin: güç kabloları (**24-pin ATX VE 4/8-pin CPU**), RAM'in tam oturup oturmadığı, ekran kartının yuvasına tam oturması ve CMOS sıfırlama (clear CMOS). Minimum donanımla açmayı deneyin (tek RAM çubuğu; dahili grafik iGPU varsa harici ekran kartını çıkararak).
 
 > **Özet Benzetme:** POST, görev öncesi ekipman kontrolü gibidir — yola çıkmadan önce her parçanın çalıştığını doğrularsınız. Kontrolde bir şey başarısız olursa, sorunu görev sırasında değil çıkmadan önce çözersiniz. Başarısız bir POST bip kodu tam olarak hangi parçanın bozuk olduğunu söyler.
-> 
 
 ## MBR vs GPT Bölümleme Tabloları
 
@@ -53,4 +51,4 @@ Sistem güç aldığında CPU, işletim sistemini yüklemeye çalışmadan önce
 - **128 bölüme kadar** destekler.
 - Pratikte bir boyut sınırı yoktur; **2 TB'tan büyük diskler için zorunludur.**
 - UEFI önyüklemesi için gereklidir.
-- Yedeklilik amacıyla bölümleme tablosunun bir yedeğini diskin sonunda da saklar. Her bölümün benzersiz bir GUID (Globally Unique Identifier) kimliği vardır.
+- Yedeklilik amacıyla bölümleme tablosunun bir yedeğini diskin sonunda da saklar. Her bölümün benzersiz bir GUID'i (Globally Unique Identifier) vardır.

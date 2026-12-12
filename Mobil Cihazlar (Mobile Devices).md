@@ -16,13 +16,13 @@
 * **RAM (SO-DIMM):** Dizüstü bilgisayarlar SO-DIMM kullanır (masaüstü DIMM'in yarı uzunluğundadır; DDR4 260-pin, DDR5 262-pin). Bazı ultrabook'larda RAM anakarta lehimlidir — yükseltilemez.
 * **Depolama (Storage):** M.2 NVMe SSD (en hızlı), M.2 SATA SSD veya 2.5" SATA SSD. Ultrabook'larda genellikle lehimli NVMe bulunur — yükseltme önemliyse satın almadan önce teknik özellikleri kontrol edin.
 * **Batarya (Battery):** Şarj edilebilir lityum-iyon veya lityum-polimer. Dahili (ultrabook'lar) veya çıkarılabilir (eski dizüstü bilgisayarlar). Kapasite **mAh** veya **Wh** cinsinden ölçülür. Şişmiş batarya = kullanımı derhal durdurun (yangın/patlama riski).
-* **Ekran (Display):** LCD (TN/IPS) veya OLED panel. Anakarta **eDP (embedded DisplayPort)** şerit kablosu ile bağlanır (eski standart: **LVDS**). Arka aydınlatma (eski nesil CCFL veya LED). CCFL arka aydınlatmalar için **invertör (inverter)** gereklidir (eski nesil).
+* **Ekran (Display):** LCD (TN/IPS) veya OLED panel. Anakarta **eDP (embedded DisplayPort)** şerit kablosu ile bağlanır (eski standart: **LVDS**). Arka aydınlatma: LED veya eski nesil CCFL. CCFL arka aydınlatmalar için **invertör (inverter)** gereklidir (eski nesil).
 * **Kablosuz Ağ Kartı (Wireless NIC):** M.2 Key E veya mini PCIe kart. Genellikle aynı kart üzerinde hem Wi-Fi hem de Bluetooth destekler. Anten kabloları ekran kapağının içinden geçer.
 * **Dokunmatik Yüzey (Touchpad):** Dahili işaretleme aygıtı. Dahili USB veya PS/2 üzerinden bağlanır. Bazılarında ayrı sol/sağ tuşlar vardır; bazılarında ise tüm yüzey tuş olarak çalışır (**clickpad**).
 * **Web Kamerası / Mikrofon:** Ekran çerçevesine (bezel) gömülüdür. Dahili USB üzerinden bağlanır. Gizlilik odaklı tasarımlarda fiziksel kapak (shutter) ile kapatılabilir.
 * **Biyometri (Biometrics):** Parmak izi okuyucu (touchpad veya güç tuşu üzerinde) ya da IR kamera (Windows Hello yüz tanıma). **Windows Hello** = PIN, parmak izi, yüz tanıma veya güvenlik anahtarı.
 * **NFC:** Yakın Alan İletişimi (Near Field Communication). ~4 cm menzil. Temassız ödemeler, çevre birimi eşleştirme ve dokundur-bağlan (tap-to-connect) için kullanılır.
-* **Sayısallaştırıcı (Digitizer):** Ekran üzerindeki dokunmatik katmandır. **Kapasitif** (parmak dokunuşu) veya **aktif kalem** (altında basınca duyarlı stylus destekleyen digitizer). İkisi bir arada (convertible) dizüstü bilgisayarlarda ve tabletlerde kullanılır.
+* **Sayısallaştırıcı (Digitizer):** Ekran üzerindeki dokunmatik katmandır. **Kapasitif** (parmak dokunuşu) veya **aktif kalem** (basınca duyarlı stylus destekleyen digitizer). İkisi bir arada (convertible) dizüstü bilgisayarlarda ve tabletlerde kullanılır.
 
 ## Mobil Cihaz Bağlantıları (Mobile Device Connectivity)
 
@@ -55,19 +55,19 @@
 ## Mobil Sorun Giderme (Mobile Troubleshooting)
 
 * **Şişmiş Batarya (Swollen Battery):** Kullanımı derhal durdurun. Lityum şişmesi kimyasal bozulmayı gösterir. Yangın ve patlama riski vardır. Kesinlikle delmeyin veya şarj etmeyin. Yetkili bir geri dönüşüm veya onarım merkezine götürün.
-* **Aşırı Isınma (Overheating):** Arka planda CPU tüketen uygulamaları kontrol edin. Şarj ederken kılıfı çıkarın (ısı dağılımını azaltır). Doğrudan güneş ışığı altında şarj etmekten kaçının. **Throttling:** Cihazın ısıyı düşürmek için kendi hızını kasıtlı olarak yavaşlatmasıdır.
+* **Aşırı Isınma (Overheating):** Arka planda CPU tüketen uygulamaları kontrol edin. Şarj ederken kılıfı çıkarın (kılıf ısı dağılımını engeller). Doğrudan güneş ışığı altında şarj etmekten kaçının. **Throttling:** Cihazın ısıyı düşürmek için kendi hızını kasıtlı olarak yavaşlatmasıdır.
 * **Ekran Sorunları (Screen Issues):** **Soluk ekran** = arızalı arka aydınlatma veya düşük parlaklık ayarı. **Hayalet dokunuş (Ghost touch)** = digitizer kalibrasyon hatası veya hasarı. **Ölü piksel** = kalıcı ekran kusuru. **Titreme (Flickering)** = gevşek ekran kablosu veya arızalanan ekran.
 * **Düşük Pil Ömrü (Poor Battery Life):** Ekran parlaklığını (en büyük tüketici), arka plan uygulama yenilemeyi, konum servislerini ve push e-postaları kontrol edin. Pil sağlığı şarj döngüleriyle azalır — **%80 sağlığın altında** batarya değişimi düşünülmelidir.
 * **Bağlantı Sorunları (Connectivity Issues):** Tüm radyoları sıfırlamak için uçak modunu açıp kapatın. Wi-Fi ağını unutup tekrar bağlanın. Hücresel sinyal gücünü kontrol edin. Sorun devam ederse ağ ayarlarını sıfırlayın (kayıtlı Wi-Fi parolalarını siler).
 * **Zararlı Yazılım Belirtileri (Malware Indicators):** Beklenmedik veri kullanımı, aşırı pil tüketimi, izinsiz kamera/mikrofon erişimi, beklenmedik açılır pencereler, yeni bilinmeyen uygulamalar ve yavaş performans. Son çare olarak fabrika ayarlarına sıfırlayın (factory reset).
-* **Hatalı Şarj (Improper Charging):** Doğru watt değerinde şarj cihazı kullanın — çok düşük watt yavaş şarj eder, çok yüksek/uyumsuz cihaz bataryaya zarar verebilir. Şarj sırasında hafif ısınma normaldir ancak aşırı sıcaklık arıza belirtisidir. Kabloyu ve portu hasar veya kir açısından kontrol edin.
+* **Hatalı Şarj (Improper Charging):** Doğru watt değerinde şarj cihazı kullanın — çok düşük watt yavaş şarj eder, çok yüksek veya uyumsuz şarj cihazı bataryaya zarar verebilir. Şarj sırasında hafif ısınma normaldir ancak aşırı sıcaklık arıza belirtisidir. Kabloyu ve portu hasar veya kir açısından kontrol edin.
 
-## Dizüstü Bilgisayar Söküm Uygulamaları
+## Dizüstü Bilgisayar Söküm En İyi Uygulamaları
 
 * **Her adımı belgeleyin:** Söküm öncesinde ve sırasında fotoğraf çekin.
 * **Doğru aletleri kullanın:** Plastik açma aparatı (spudger/pry tool), yıldız (Phillips) ve Torx tornavidalar, cımbız.
 * **Vidaları düzenli tutun:** Manyetik bir mat kullanın veya vidaları etiketlenmiş bir kağıda bantlayın.
 * **Batarya bağlantısını kesin:** Herhangi bir dahili bileşen üzerinde çalışmadan önce mutlaka bataryayı ayırın.
-* **ESD bilekliği kullanın:** Dizüstü bilgisayarlar kompakt tasarımları nedeniyle masaüstü bilgisayarlardan daha ESD (elektrostatik deşarj) hassastır.
+* **ESD bilekliği kullanın:** Dizüstü bilgisayarlar kompakt tasarımları nedeniyle masaüstü bilgisayarlardan daha ESD'ye (elektrostatik deşarj) karşı daha hassastır.
 * **Referans kılavuzlara bakın:** Modele özel söküm adımları için üretici dokümantasyonunu veya iFixit rehberlerini inceleyin.
 * **Şerit kablolara ve ZIF konektörlere özen gösterin:** Kabloyu çekmeden önce mutlaka kilit mandalını (locking tab) yukarı kaldırın.

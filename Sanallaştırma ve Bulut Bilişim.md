@@ -32,7 +32,7 @@
 * **PaaS (Platform as a Service):** Uygulamayı ve veriyi siz yönetirsiniz; sağlayıcı işletim sistemini ve altyapıyı yönetir. **Hedef kitle:** Geliştiriciler / veritabanı yöneticileri. **Örnek:** Google App Engine.
 * **SaaS (Software as a Service):** Her şeyi sağlayıcı yönetir; siz yalnızca uygulamayı kullanırsınız. **Hedef kitle:** Son kullanıcılar. **Örnek:** Office 365, Gmail.
 
-> **Sınav İpucu:** Hedef kitleyi aklında tut: **IaaS → Sistem Yöneticileri**, **PaaS → Geliştiriciler/DBA'ler**, **SaaS → Son Kullanıcılar**. Ne kadar çok katmanı siz yönetirseniz, kontrolünüz ve sorumluluğunuz o kadar artar. Sağlayıcı ne kadar çok yönetirse, kontrolünüz azalır ama yönetim yükünüz de o kadar hafifler.
+> **Sınav İpucu:** Hedef kitleyi aklınızda tutun: **IaaS → Sistem Yöneticileri**, **PaaS → Geliştiriciler/DBA'ler**, **SaaS → Son Kullanıcılar**. Ne kadar çok katmanı siz yönetirseniz, kontrolünüz ve sorumluluğunuz o kadar artar. Sağlayıcı ne kadar çok yönetirse, kontrolünüz azalır ama yönetim yükünüz de o kadar hafifler.
 
 ### Bulut Bilişim Temel Özellikleri (Domain 4.2)
 

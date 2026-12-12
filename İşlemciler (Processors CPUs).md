@@ -45,7 +45,7 @@
 | **Core i3** | **Ryzen 3** | Giriş seviyesi / bütçe dostu. Ofis işleri, hafif görevler. |
 | **Core i5** | **Ryzen 5** | Orta seviye / ana akım. Çoğu kullanıcı için en iyi fiyat/performans dengesi. |
 | **Core i7** | **Ryzen 7** | Yüksek performans. Oyun, içerik üretimi. |
-| **Core i9** | **Ryzen 9** | Meraklı / iş istasyonu (workstation). Maksimum çekirdek ve önbellek. |
+| **Core i9** | **Ryzen 9** | Üst düzey kullanıcı (Enthusiast) / iş istasyonu (workstation). Maksimum çekirdek ve önbellek. |
 | **Xeon** | **EPYC / Threadripper** | Sunucu ve veri merkezi. ECC RAM desteği, yüksek çekirdek sayısı, çoklu soket. |
 | **Celeron / Pentium** | **Athlon** | Bütçe / gömülü sistemler. Temel bilgi işlem görevleri. |
 
@@ -55,5 +55,5 @@
 | :--- | :--- | :--- |
 | **Intel** | LGA 1700 | Masaüstü Core 12., 13. ve 14. nesil; anakart BIOS desteğini kontrol edin |
 | **Intel** | LGA 1851 | Core Ultra masaüstü Series 2 (Arrow Lake) |
-| **AMD** | AM4 | Ryzen 1000–5000 serisi (PGA yapıda) |
-| **AMD** | AM5 | Ryzen 7000 serisi ve sonrası (LGA yapıda) |
+| **AMD** | AM4 | Ryzen 1000–5000 serisi (PGA yapısında) |
+| **AMD** | AM5 | Ryzen 7000 serisi ve sonrası (LGA yapısında) |

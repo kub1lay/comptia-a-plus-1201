@@ -24,7 +24,7 @@
 3. **Pozlama / Yazma (Exposing / Writing):** Lazer ışını, tonerin yapışması gereken yerlerdeki negatif yükü seçici olarak azaltır/kaldırır ve tambur üzerinde gizli bir görüntü (**latent image**) oluşturur.
 4. **Geliştirme (Developing):** Negatif yüklü toner parçacıkları, tamburun daha az negatif olan (lazerin vurduğu) bölgelerine çekilir. Toner gizli görüntüye yapışır.
 5. **Aktarma (Transferring):** Aktarım korona teli veya silindiri kağıda **pozitif yük** uygular; böylece negatif yüklü toneri tamburdan çekip kağıdın üzerine alır.
-6. **Sabitleme (Fusing):** Fuser ünitesi (ısıtıcı silindir + basınç silindiri), yaklaşık ~400°F (~200°C) ısı ve basınç kullanarak toneri eritip kağıt liflerinin içine işler. Toneri kalıcı olarak sabitler.
+6. **Sabitleme (Fusing):** Fuser ünitesi (ısıtıcı silindir + basınç silindiri), yaklaşık 200°C (400°F) ısı ve basınç kullanarak toneri eritip kağıt liflerinin içine işler. Toneri kalıcı olarak sabitler.
 7. **Temizleme (Cleaning):** Temizleme bıçağı (cleaning blade) tamburda kalan fazla toneri sıyırır. Silme lambası (erase lamp) veya şarj silindiri kalan elektrik yükünü boşaltarak tamburu bir sonraki sayfaya hazırlar.
 
 > **Sınav İpucu:** 7 adımın sırası: **Processing → Charging → Exposing → Developing → Transferring → Fusing → Cleaning**. Ezberleme ipucu: **PCEDT FC** (*"Pretty Cool Elephants Don't Typically Fight Cats"*). Core 1 sınavında en çok test edilen konulardan biridir.
@@ -50,7 +50,7 @@
 * **Lazer — Bakım Kiti (Maintenance Kit):** Fuser, aktarım silindiri ve kağıt alma silindirlerini içerir. Üreticinin belirttiği sayfa sayısında (genellikle 200.000–300.000 sayfa) değiştirin. Değişim sonrası sayfa sayacını sıfırlayın.
 * **Lazer — Tambur (Drum):** Bazı tasarımlarda tonerden ayrıdır. Yeni tonere rağmen baskı kalitesi bozuksa değiştirin. **Işıktan koruyun** — ışığa duyarlıdır (photosensitive).
 * **Inkjet — Kartuşlar:** Mürekkep azaldığında değiştirin. OEM veya uyumlu kartuş kullanın. Bazı yazıcılar siyah-beyaz baskı için bile tüm renkli kartuşların dolu olmasını şart koşar.
-* **Inkjet — Baskı Kafası (Print Head):** Yazıcı yazılımından temizleme döngüsü çalıştırın. Birden fazla temizlik gerekebilir; ancak aşırı temizlik mürekkebi israf eder. Tıkanıklık varsa kafanın kuruması/açılması için beklemek bazen bir gecede sorunu çözebilir.
+* **Inkjet — Baskı Kafası (Print Head):** Yazıcı yazılımından temizleme döngüsü çalıştırın. Birden fazla temizlik gerekebilir; ancak aşırı temizlik mürekkebi israf eder. Tıkanıklık varsa mürekkebin çözülüp kafanın açılması için bir gece beklemek bazen sorunu çözebilir.
 * **Termal — Isıtma Elemanı:** İzopropil alkol ve pamuklu çubukla temizleyin. Kağıt rulolarını değiştirin — termal kağıdın raf ömrü sınırlıdır ve ısıya/ışığa duyarlıdır.
 * **Impact (Vuruşlu) — Şerit:** Çıktı soluklaştığında mürekkep şeridini değiştirin. İğneler aşınmış veya kırılmışsa baskı kafasını değiştirin.
 

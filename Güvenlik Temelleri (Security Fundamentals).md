@@ -7,13 +7,12 @@
 - **Erişilebilirlik (Availability):** Sistemlerin ve verilerin yetkili kullanıcılar tarafından ihtiyaç duyulduğunda erişilebilir olmasıdır. Yedeklilik (redundancy), yedeklemeler, RAID, failover ve UPS ile sağlanır. **İhlal:** Sistemin veya verinin erişilemez hale gelmesi (fidye yazılımı/ransomware, DDoS, donanım arızası).
 
 > **Özet Benzetme:** CIA Üçlüsü görevin kendisidir. **Gizlilik** = bilmesi gereken prensibi. **Bütünlük** = istihbaratın doğru olduğuna güvenebilmek. **Erişilebilirlik** = ihtiyaç duyduğunda iletişimin ayakta olması. Bu üç ayaktan biri eksilirse görev tehlikeye girer.
-> 
 
 ## Kimlik ve Erişim Yönetimi (IAM)
 
 - **Tanımlama (Identification):** Kim olduğunu iddia etmektir. Kullanıcı adı, çalışan numarası, e-posta adresi. Henüz doğrulanmamıştır.
 - **Kimlik Doğrulama (Authentication):** İddia edilen kimliği kanıtlamaktır. Parola, PIN, biyometri, akıllı kart, güvenlik anahtarı (token).
-- **Yetkilendirme (Authorization):** Kimlik doğrulandıktan sonra nelere erişimine izin verildiğidir. İzinler, grup üyelikleri ve erişim kontrol listeleri (ACL) ile belirlenir.
+- **Yetkilendirme (Authorization):** Kimlik doğrulandıktan sonra nelere erişmesine izin verildiğidir. İzinler, grup üyelikleri ve erişim kontrol listeleri (ACL) ile belirlenir.
 - **Hesap Tutma / Denetim (Accounting / Auditing):** Kimliği doğrulanmış kullanıcıların ne yaptığını takip etmektir. Erişim, değişiklik ve eylem günlükleri (logs) tutulur. **İnkar Edememe (Non-repudiation):** Kullanıcı yaptığı eylemi inkar edemez.
 
 ## Güvenlik İlkeleri (Security Principles)
@@ -33,13 +32,12 @@
     - *Olduğun bir şey (Something you are):* Parmak izi, retina, yüz tanıma, ses.
     - Gerçek MFA, **iki FARKLI kategoriden** faktör gerektirir.
 - **Windows Hello:** Microsoft'un biyometrik ve PIN tabanlı kimlik doğrulama çerçevesidir. Seçenekler: PIN, parmak izi, yüz tanıma (IR kamera), FIDO2 güvenlik anahtarı. PIN cihaza özeldir — parola ile aynı riski taşımaz.
-- **SSO (Single Sign-On / Tek Oturum Açma):** Bir kez kimlik doğrulayarak birden fazla sisteme erişim sağlar. **SAML** yaygın kullanılan protokoldür. Active Directory, Windows etki alanı için SSO sağlar. Parola yorgunluğunu azaltır ancak hesap ele geçirilirse tek bir hata noktası (single point of failure) oluşturur.
+- **SSO (Single Sign-On / Tek Oturum Açma):** Bir kez kimlik doğrulayarak birden fazla sisteme erişim sağlar. **SAML** yaygın kullanılan protokoldür. Active Directory, Windows etki alanı için SSO sağlar. Parola ezberleme yükünü (password fatigue) azaltır ancak hesap ele geçirilirse tek bir hata noktası (single point of failure) oluşturur.
 - **OTP (Tek Kullanımlık Parola):** Yalnızca tek kullanım için geçerlidir. **TOTP** = Zaman tabanlı (Google Authenticator, 30 saniyede bir yenilenir). **HOTP** = Sayaç tabanlı. Tekrar saldırılarını (replay attacks) önler.
 - **Donanım Token (Hard Token):** Fiziksel güvenlik anahtarı (YubiKey, RSA SecurID). OTP üretir veya FIDO2 protokolünü kullanır. Oltalama saldırılarına (phishing) karşı dirençlidir — kod belirli web sitesi URL'sine bağlıdır.
 - **Yazılım Token (Soft Token):** Akıllı telefondaki kimlik doğrulama uygulaması (Google Authenticator, Microsoft Authenticator, Duo). TOTP kodları üretir. Donanım token'dan daha az güvenlidir (telefon ele geçirilebilir) ancak SMS'ten çok daha güvenlidir.
 
 > **Sınav İpucu:** Parola + PIN = **MFA DEĞİLDİR** (ikisi de "bildiğin bir şey"). Parola + kimlik doğrulama uygulaması = **MFA'dır** ("bildiğin" + "sahip olduğun"). Parmak izi + yüz tanıma = **MFA DEĞİLDİR** (ikisi de "olduğun bir şey"). İki faktör mutlaka **iki FARKLI kategoriden** gelmelidir.
-> 
 
 ## NTFS vs Paylaşım (Share) İzinleri
 
@@ -48,8 +46,7 @@
 - **Etkin İzinler (Effective Permissions):** Ağ üzerinden erişimde **HEM NTFS hem de Share izinleri** birlikte uygulanır ve iki kümenin birleşiminden **EN KISITLAYICI OLANI** geçerli olur. Örnek: NTFS = Full Control, Share = Read → Ağ üzerinden etkin izin = **Read**.
 - **Miras Alma (Inheritance):** NTFS izinleri üst klasörden alt klasörlere ve dosyalara akar. Özel izinler ayarlamak için belirli klasörlerde miras alma devre dışı bırakılabilir (break inheritance). Açıkça tanımlanan (explicit) izinler miras alınanların önüne geçer.
 
-> **Sınav İpucu:** Yerel erişim = yalnızca NTFS izinleri geçerlidir. Ağ erişimi = hem NTFS hem Share izinleri uygulanır, en kısıtlayıcı birleşim kazanır. Sınav bu ayrımı çok sever — kullanıcının yerelden mi yoksa ağ üzerinden mi eriştiğini anlamak için senaryoyu dikkatle oku.
-> 
+> **Sınav İpucu:** Yerel erişim = yalnızca NTFS izinleri geçerlidir. Ağ erişimi = hem NTFS hem Share izinleri uygulanır, en kısıtlayıcı birleşim kazanır. Sınav bu ayrımı çok sever — kullanıcının yerelden mi yoksa ağ üzerinden mi eriştiğini anlamak için senaryoyu dikkatle okuyun.
 
 ## Şifreleme Kavramları (Encryption Concepts)
 

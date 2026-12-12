@@ -27,9 +27,9 @@ RAM (Random Access Memory — Rastgele Erişimli Bellek) **geçicidir (volatile)
 
 ## Sanal Bellek (Virtual Memory)
 
-Fiziksel RAM dolduğunda işletim sistemi, depolama diskinin bir bölümünü taşma alanı olarak kullanır — buna Windows'ta **page file (sayfa dosyası)**, Linux'ta **swap space (takas alanı)** denir. Sanal bellek, fiziksel RAM'e kıyasla dramatik biçimde daha yavaştır (nanosaniyelere karşı milisaniyeler). Sıkça sanal bellek kullanan bir sistemin daha fazla fiziksel RAM'e ihtiyacı vardır. **Belirtisi:** Yüksek disk aktivitesiyle birlikte yavaş performans.
+Fiziksel RAM dolduğunda işletim sistemi, depolama diskinin bir bölümünü taşma alanı olarak kullanır — buna Windows'ta **page file (sayfa dosyası)**, Linux'ta **swap space (takas alanı)** denir. Sanal bellek, fiziksel RAM'e kıyasla belirgin biçimde daha yavaştır (nanosaniyelere karşı milisaniyeler). Sıkça sanal bellek kullanan bir sistemin daha fazla fiziksel RAM'e ihtiyacı vardır. **Belirtisi:** Yüksek disk aktivitesiyle birlikte yavaş performans.
 
-> **Sınav İpucu:** Bir sistem sürekli disk yoğunluğuyla (disk thrashing) yavaş çalışıyorsa, en maliyet-etkin çözüm **daha fazla RAM eklemektir**. Sanal bellek geçici bir tampon çözümdür, asıl çözüm değildir.
+> **Sınav İpucu:** Bir sistem sürekli disk yoğunluğuyla (disk thrashing) yavaş çalışıyorsa, en uygun maliyetli çözüm **daha fazla RAM eklemektir**. Sanal bellek geçici bir tampon çözümdür, asıl çözüm değildir.
 
 ## Bellek Sorun Giderme İpuçları
 

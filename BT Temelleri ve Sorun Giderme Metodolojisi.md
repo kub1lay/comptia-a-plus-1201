@@ -33,9 +33,9 @@
 7. **Bulguları, Eylemleri ve Sonuçları Belgeleyin (Document findings, actions, and outcomes):**
    Sorunun ne olduğunu, neyin sebep olduğunu, neyin çözdüğünü ve tekrarını önlemek için neler yapıldığını kayıt altına alın.
 
-> **Sınav İpucu:** Bu metodoloji, teknik sorunlar için her seferinde uygulayacağın standart yaklaşımdır. Sınavda senaryolar verilip "bir sonraki adım nedir?" diye sorulur; **sıralamayı ezbere bil.** **"Teoriyi test et"** adımı her zaman **"Eylem planı oluştur"** adımından önce gelir.
+> **Sınav İpucu:** Bu metodoloji, teknik sorunlar için her seferinde uygulayacağınız standart yaklaşımdır. Sınavda senaryolar verilip "bir sonraki adım nedir?" diye sorulur; **sıralamayı ezbere bilin.** **"Teoriyi test et"** adımı her zaman **"Eylem planı oluştur"** adımından önce gelir.
 
-> **Kritik Kural:** Sınav, bir teori **DOĞRULANMADIĞINDA** ne yapılacağını sıkça sorar — doğru cevap **yeni bir teori oluşturmak veya üst birime yönlendirmektir (escalate)**. Doğrulanmış bir teori olmadan asla doğrudan uygulama aşamasına atlama.
+> **Kritik Kural:** Sınav, bir teori **DOĞRULANMADIĞINDA** ne yapılacağını sıkça sorar — doğru cevap **yeni bir teori oluşturmak veya üst birime yönlendirmektir (escalate)**. Doğrulanmış bir teori olmadan asla doğrudan uygulama aşamasına atlamayın.
 
 ## Donanım, Depolama ve Ekran Sorun Giderme (Domain 5 — %28 Ağırlık)
 
